@@ -11,13 +11,19 @@
 <i>Presents the studio's services, a comparison of its systems, how a project runs and a way to get in touch.</i></p>
 
 <p align="center">
-  <a href="#-quickstart"><b>💻 Quickstart</b></a> |
-  <a href="#️-page-sections"><b>🗺️ Page sections</b></a>
+  <a href="#quickstart"><b>Quickstart</b></a> |
+  <a href="#page-sections"><b>Page sections</b></a>
 </p>
 
----
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## 🗺️ Page sections
+## Preview
+
+<p align="center"><img src="docs/assets/screenshot.png" alt="The live landing page" width="90%"></p>
+
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
+
+## Page sections
 
 | Section | What it shows |
 |---|---|
@@ -26,9 +32,9 @@
 | **Implementation protocol** | The steps of a project |
 | **About** | The studio |
 
----
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## 💻 Quickstart
+## Quickstart
 
 No build step is needed.
 
@@ -40,9 +46,9 @@ python -m http.server 8000
 
 Open **http://localhost:8000**.
 
----
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## 🗂️ Repository
+## Repository
 
 ```text
 index.html     the landing page
